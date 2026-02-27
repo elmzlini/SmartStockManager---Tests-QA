@@ -1,0 +1,48 @@
+{
+  "admin": {
+    "username": "admin@smartstock.com",
+    "password": "admin123",
+    "firstName": "Super",
+    "lastName": "Admin",
+    "role": "admin"
+  },
+  "normalUser": {
+    "username": "test1@smartstock.com",
+    "password": "User@123456",
+    "firstName": "test1",
+    "lastName": "test1r",
+    "role": "user"
+  },
+  "newUsers": [
+    {
+      "firstName": "Marie",
+      "lastName": "Durand",
+      "email": "marie.durand@entreprise.com",
+      "password": "Marie@2024",
+      "role": "user"
+    },
+    {
+      "firstName": "Pierre",
+      "lastName": "Martin",
+      "email": "pierre.martin@entreprise.com",
+      "password": "Pierre@2024",
+      "role": "user"
+    }
+  ],
+  "invalidUsers": [
+    {
+      "firstName": "",
+      "lastName": "Test",
+      "email": "test@test.com",
+      "password": "Pass@123",
+      "expectedError": "Le prénom est requis"
+    },
+    {
+      "firstName": "Test",
+      "lastName": "",
+      "email": "test@test.com",
+      "password": "Pass@123",
+      "expectedError": "Le nom est requis"
+    }
+  ]
+}

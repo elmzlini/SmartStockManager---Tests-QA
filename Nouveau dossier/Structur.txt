@@ -1,0 +1,20 @@
+smartstock-manager-qa/
+├── cypress/
+│   ├── e2e/                 # (ou integration/) Vos tests
+│   │   ├── login.cy.js
+│   │   ├── product-crud.cy.js
+│   │   └── stock-management.cy.js
+│   ├── fixtures/             # Données de test statiques (JSON)
+│   │   ├── users.json        # { "validAdmin": { "username": "...", "password": "..." } }
+│   │   └── products.json
+│   ├── support/              # LE CŒUR DU FRAMEWORK
+│   │   ├── commands.js       # Commandes personnalisées (cy.login(), cy.addProduct()...)
+│   │   ├── e2e.js            # Hooks et imports globaux
+│   │   └── pages/            # *** Design Pattern Page Object Model (POM) ***
+│   │       ├── LoginPage.js
+│   │       ├── DashboardPage.js
+│   │       └── ProductPage.js
+│   └── downloads/ (ignoré)
+├── cypress.config.js          # Configuration
+├── package.json
+└── README.md                  # Votre vitrine sur GitHub

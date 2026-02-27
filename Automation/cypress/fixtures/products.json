@@ -1,0 +1,30 @@
+{
+  "validProduct": {
+    "name": "Laptop Dell XPS 13",
+    "description": "Laptop haute performance",
+    "price": 1299.99,
+    "stock": 50,
+    "category": "Electronique",
+    "sku": "DELL-XPS-13"
+  },
+  "minimalProduct": {
+    "name": "Cable USB-C",
+    "price": 19.99,
+    "stock": 200,
+    "category": "Informatique"
+  },
+  "invalidProducts": [
+    {
+      "name": "",
+      "price": 10,
+      "stock": 5,
+      "expectedError": "Le nom du produit est requis"
+    },
+    {
+      "name": "Test",
+      "price": -10,
+      "stock": 5,
+      "expectedError": "Le prix doit être positif"
+    }
+  ]
+}
