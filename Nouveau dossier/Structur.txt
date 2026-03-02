@@ -1,4 +1,4 @@
-smartstock-manager-qa/
+
 ├── cypress/
 │   ├── e2e/                 # (ou integration/) Vos tests
 │   │   ├── login.cy.js
